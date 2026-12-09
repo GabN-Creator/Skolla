@@ -207,3 +207,9 @@ npm run build        # build de produção
 
 A lista completa está na seção 8 do contrato da API.
 
+## Contribuidores
+
+- João Pedro Rodrigues
+- Gabriella Noara
+- Victor Machado
+
